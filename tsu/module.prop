@@ -1,0 +1,6 @@
+id=tsu-su-command
+name=tsu command
+version=1.0
+versionCode=1
+author=th3_olegsey
+description=Adds tsu command from termux to shell

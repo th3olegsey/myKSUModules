@@ -1,0 +1,9 @@
+#!/bin/sh
+tsupath=/data/data/com.termux/files/usr/bin/tsu
+if [ -f $tsupath ]; then
+    su --shell $tsupath
+else
+    echo '$tsupath not found'
+    echo 'open termux and install tsu:'
+    echo 'pkg install tsu'
+fi
